@@ -72,7 +72,7 @@ text leaves the machine.
     decisions without a qualified professional reviewing the output.
 
     If you deploy it in a care setting, you are responsible for complying with
-    the rules that apply, such as the EU Medical Device Regulation (when used
+    the rules that apply, such as the EU Medical Device Regulation (when use
     for a medical purpose), the GDPR (voice recordings are personal data and
     can be health data) and the EU AI Act.
 
@@ -83,19 +83,8 @@ this page with the project name, a short description, a public link and how
 you used the framework. You can also open an issue or email
 [e.m.vanwolfswinkel@saxion.nl](mailto:e.m.vanwolfswinkel@saxion.nl).
 
-## Acknowledgements
 
 
-<div style="position: relative; padding-bottom: 56.25%; height: 0; overflow: hidden; max-width: 100%;">
-  <iframe
-    src="https://www.youtube.com/embed/pzYYJuhoDME"
-    title="YouTube video player"
-    style="position: absolute; top: 0; left: 0; width: 100%; height: 100%; border: 0;"
-    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
-    referrerpolicy="strict-origin-when-cross-origin"
-    allowfullscreen>
-  </iframe>
-</div>
 
 Audio Ops was developed within applied research projects at Saxion University
 of Applied Sciences, some of them co-funded by Regieorgaan SIA. We thank the
